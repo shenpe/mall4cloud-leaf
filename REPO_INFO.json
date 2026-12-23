@@ -1,0 +1,19 @@
+{
+  "name": "mall4cloud-leaf",
+  "system": "mall4cloud",
+  "role": "SERVICE",
+  "description": "分布式 ID 服务（Leaf）：为各业务表提供全局唯一主键。",
+  "techStack": "Java 17 / Spring Boot 4.0.3 / Spring Cloud / Nacos / Maven",
+  "isEntry": false,
+  "allowAgentModify": true,
+  "buildCommand": "mvn -q -DskipTests package",
+  "testCommand": "mvn -q test",
+  "dependsOn": [
+    "mall4cloud-common-api"
+  ],
+  "modules": [
+    "mall4cloud-leaf"
+  ],
+  "language": "Java",
+  "port": 9100
+}
